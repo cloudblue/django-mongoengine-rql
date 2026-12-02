@@ -44,7 +44,7 @@ pytest = "^9.0.3"
 pytest-cov = "^2.10.1"
 pytest-django = "^4.4"
 pytest-mock = "^3.3.1"
-coverage = {extras = ["toml"], version = "^5.3"}
+coverage = {extras = ["toml"], version = "^7.16"}
 flake8 = "^7.2"
 flake8-black = "0.*"
 flake8-bugbear = "^25.0"
