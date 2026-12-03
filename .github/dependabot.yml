@@ -8,7 +8,8 @@ updates:
       interval: "monthly"
     cooldown:
       default-days: 7
-    open-pull-requests-limit: 2
+    # Room for the major updates that come as their own pull requests, next to the monthly group.
+    open-pull-requests-limit: 5
     groups:
       python-dependencies:
         applies-to: version-updates
