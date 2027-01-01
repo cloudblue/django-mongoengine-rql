@@ -53,7 +53,7 @@ flake8-cognitive-complexity = "^0.1"
 flake8-commas = "^4.0"
 flake8-isort = "^7.1"
 flake8-broken-line = "^1.0"
-isort = "5.*"
+isort = "9.*"
 Sphinx = "^7.3.7"
 sphinx-rtd-theme = "^1.0.0"
 
